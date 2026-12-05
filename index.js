@@ -163,7 +163,8 @@ const LOGOUT_SITES = {
   USOSWEB_PWR: ['GET', 'https://web.usos.pwr.edu.pl/kontroler.php?_action=logowaniecas/wyloguj'], // added by @szymsun
   USOSWEB_PRZ: ['GET', 'https://usos.prz.edu.pl/kontroler.php?_action=logowaniecas/wyloguj'], // added by @szymsun
   USOSWEB_PUT: ['GET', 'https://usosweb.put.poznan.pl/kontroler.php?_action=logowaniecas/wyloguj'], // added by @szymsun
-  USOSWEB_UTH: ['GET', 'https://usosweb.uth.edu.pl/kontroler.php?_action=logowaniecas/wyloguj'] // added by @szymsun 
+  USOSWEB_UTH: ['GET', 'https://usosweb.uth.edu.pl/kontroler.php?_action=logowaniecas/wyloguj'], // added by @szymsun 
+  'Wikdomain Account': ['DELETE', 'https://accapi.wikdomain.com/token/delete']
 }
 
 /**
